@@ -1,0 +1,17 @@
+pkgbase = aur-secrets
+	pkgdesc = CLI of the age secrets suite (unlock, lock, test, rotate); python3 for inventory checks
+	pkgver = 0.1.0
+	pkgrel = 1
+	url = https://github.com/haku-os/aur-secrets
+	arch = any
+	license = MIT
+	depends = bash
+	depends = age
+	depends = tar
+	depends = gzip
+	depends = python
+	options = !debug
+	source = aur-secrets-cce898648415ef1d679d31a15a279da7bbeba8f9.tar.gz::https://github.com/haku-os/aur-secrets/archive/cce898648415ef1d679d31a15a279da7bbeba8f9.tar.gz
+	sha256sums = f5658cd49451e284419b962be911272f1da47b91328d1664d528ccbadecc835d
+
+pkgname = aur-secrets
